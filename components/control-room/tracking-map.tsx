@@ -255,6 +255,9 @@ export function TrackingMap() {
   const apiKey = process.env.NEXT_PUBLIC_GOOGLE_MAPS_API_KEY || ""
   const mapId = process.env.NEXT_PUBLIC_GOOGLE_MAPS_MAP_ID || ""
 
+  console.log("[v0] Google Maps API Key present:", !!apiKey, "length:", apiKey.length)
+  console.log("[v0] Google Maps Map ID present:", !!mapId, "length:", mapId.length)
+
   return (
     <div className="flex h-screen flex-col bg-background">
       {/* Header */}
